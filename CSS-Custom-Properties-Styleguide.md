@@ -1,5 +1,3 @@
-# CSS Custom Properties Styleguide
-
 An initial draft of a styleguide. This is not set in stone and can be changed.
 
 ## 1. Naming conventions
