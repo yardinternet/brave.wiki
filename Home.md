@@ -1,11 +1,10 @@
-# brave wiki
+# Brave Wiki
 
 Welkom! Deze wiki bevat documentatie en upgrade guides voor Brave.
 
 ## Snel naar
 
 - [CSS Custom Properties Styleguide](CSS-Custom-Properties-Styleguide)
-- [Archived](Archived)
 
 ## Nieuwste WordPress upgrades
 
@@ -18,4 +17,4 @@ Welkom! Deze wiki bevat documentatie en upgrade guides voor Brave.
 
 ## Oudere upgrade guides
 
-De guides voor WordPress 6.0 t/m 6.3 staan onder [Archived](Archived).
+De guides voor WordPress 6.0 t/m 6.3 staan in de sidebar onder **Archived**.
