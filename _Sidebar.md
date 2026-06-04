@@ -1,4 +1,4 @@
-## Navigatie
+## Guides
 
 - [Home](Home)
 - [CSS Custom Properties Styleguide](CSS-Custom-Properties-Styleguide)
