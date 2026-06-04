@@ -13,7 +13,6 @@ Welkom! Deze wiki bevat documentatie en upgrade guides voor Brave.
 - [Update naar WordPress 6.7](Update-naar-WordPress-6.7)
 - [Update naar Wordpress 6.6](Update-naar-Wordpress-6.6)
 - [Update naar WordPress 6.5](Update-naar-WordPress-6.5)
-- [Update naar WordPress 6.4](Update-naar-WordPress-6.4)
 
 ## Oudere upgrade guides
 
