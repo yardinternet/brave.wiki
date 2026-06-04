@@ -10,10 +10,10 @@
 - [Update naar WordPress 6.7](Update-naar-WordPress-6.7)
 - [Update naar Wordpress 6.6](Update-naar-Wordpress-6.6)
 - [Update naar WordPress 6.5](Update-naar-WordPress-6.5)
-- [Update naar WordPress 6.4](Update-naar-WordPress-6.4)
+
 
 ## Archived
-
+- [Update naar WordPress 6.4](Update-naar-WordPress-6.4)
 - [Update naar WordPress 6.3](Update-naar-WordPress-6.3)
 - [Update naar WordPress 6.2](Update-naar-WordPress-6.2)
 - [Update naar WordPress 6.1](Update-naar-WordPress-6.1)
