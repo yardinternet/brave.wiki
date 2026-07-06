@@ -1,7 +1,7 @@
 1. Update WordPress en alle plugins:
 
 ```sh
-composer require roots/wordpress "7.0.*" && composer update
+composer require roots/wordpress "7.0.*" --with-all-dependencies && composer update
 
 ```
 
