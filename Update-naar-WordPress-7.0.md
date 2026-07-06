@@ -1,7 +1,7 @@
 1. Update WordPress en alle plugins:
 
 ```sh
-composer require roots/wordpress "7.0.*" wpackagist-plugin/wp-seopress "^9.6" && composer update
+composer require roots/wordpress "7.0.*" && composer update
 
 ```
 
