@@ -1,7 +1,8 @@
 1. Update WordPress en alle plugins:
 
 ```sh
-composer require roots/wordpress "7.0.*" wpackagist-plugin/wp-seopress "^9.6" --update-with-dependencies && composer update```
+composer require roots/wordpress "7.0.*" wpackagist-plugin/wp-seopress "^9.6" --update-with-dependencies && composer update
+```
 
 2. Update `@yardinternet/*` en (indien aanwezig) Vite:
 
