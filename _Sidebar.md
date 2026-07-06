@@ -5,6 +5,7 @@
 
 ## Upgrade naar WordPress
 
+- [Update naar WordPress 7.0](Update-naar-WordPress-7.0)
 - [Update naar WordPress 6.9 (is nog work in progress)](Update-naar-WordPress-6.9-(is-nog-work-in-progress))
 - [Update naar WordPress 6.8](Update-naar-WordPress-6.8)
 - [Update naar WordPress 6.7](Update-naar-WordPress-6.7)
