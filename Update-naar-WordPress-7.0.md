@@ -10,6 +10,7 @@ composer require roots/wordpress "7.0.*" --with-all-dependencies && composer upd
 > Projecten verschillen in package manager (npm vs pnpm) en niet elk project heeft Vite. Vandaar het script. 
 
 ```sh
+(
 #!/usr/bin/env bash
 set -euo pipefail
 
@@ -42,5 +43,6 @@ case "$PM" in
     fi
     ;;
 esac
+)
 ```
 
