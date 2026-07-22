@@ -36,8 +36,10 @@ case "$PM" in
     fi
     ;;
   npm)
-    YARD_PKGS=$(node -e "const p=require('./package.json');console.log(Object.keys({...p.dependencies,...p.devDependencies}).filter(k=>k.startsWith('@yardinternet/')).map(k=>k+'@latest').join(' '))")
-    npm install $YARD_PKGS
+    mapfile -t YARD_PKGS < <(node -e "const p=require('./package.json');console.log(Object.keys({...p.dependencies,...p.devDependencies}).filter(k=>k.startsWith('@yardinternet/')).join('\n'))")
+    for pkg in "${YARD_PKGS[@]}"; do
+      npm install "${pkg}@latest"
+    done
     if [ "$HAS_VITE" = "true" ]; then
       npm install vite@latest
     fi
