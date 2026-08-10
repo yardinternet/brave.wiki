@@ -55,5 +55,5 @@ Voer hiervoor de volgende stappen uit via wp cli op de server:
 ```
 1. wp site list --field=url | xargs -I% wp --url=% option update admin_email wp@yard.nl
 2. wp network meta update 1 admin_email wp@yard.nl
-3. wp user update minda --user_email=wp@yard.nl --skip-emai
+3. wp user update minda --user_email=wp@yard.nl --skip-email
 ```
