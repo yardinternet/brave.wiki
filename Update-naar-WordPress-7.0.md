@@ -48,3 +48,12 @@ esac
 )
 ```
 
+3. Update de admin_mail
+
+> We willen langzaam overstappen van helpdesk@yard.nl naar wp@yard.nl (gedeelde mailbox onder devs).
+Voer hiervoor de volgende stappen uit via wp cli op de server:
+```
+1. wp site list --field=url | xargs -I% wp --url=% option update admin_email wp@yard.nl
+2. wp network meta update 1 admin_email wp@yard.nl
+3. wp user update minda --user_email=wp@yard.nl --skip-emai
+```
