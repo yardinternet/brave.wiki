@@ -6,7 +6,7 @@ Welkom! Deze wiki bevat documentatie en upgrade guides voor Brave.
 
 - [CSS Custom Properties Styleguide](CSS-Custom-Properties-Styleguide)
 
-## Nieuwste WordPress upgrades
+## Update WordPress
 
 - [Update naar WordPress 7.1 (WIP)](Update-naar-WordPress-7.1-(WIP))
 - [Update naar WordPress 7.0](Update-naar-WordPress-7.0)
