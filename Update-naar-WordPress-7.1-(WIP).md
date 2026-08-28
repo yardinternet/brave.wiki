@@ -18,3 +18,9 @@ In `gutenberg-core` moeten alle blokken naar apiVersion 3 gezet worden. Goed che
 ### Hook voor OpenPub / OpenPDC
 
 - https://github.com/yardinternet/hollandskroon-openpdc/commit/1e77cee05c18a085c908d39b034550302537c0d8#diff-05518f55e98bcfb44a058b53513d2d997f1fb3a6d3ac5f1f2f015754cf4c2f99R73
+
+### Bug in OpenPDC
+
+https://openpub.gouda.owc-accept.yard.nl/wp-admin/post.php?post=24208&action=edit
+
+In zowel de OpenPub als OpenPDC kun je geen WYSIWYG editor aanklikken (zie bijv. interne informatie). Workaround is Advanced TinyMCE Plugin installeren en die twee vinkjes aan te zetten, maar dat is geen oplossing. 
