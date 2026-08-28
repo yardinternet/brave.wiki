@@ -3,7 +3,7 @@
 - [Home](Home)
 - [CSS Custom Properties Styleguide](CSS-Custom-Properties-Styleguide)
 
-## Upgrade naar WordPress
+## Update WordPress
 
 - [Update naar WordPress 7.1 (WIP)](Update-naar-WordPress-7.1-(WIP))
 - [Update naar WordPress 7.0](Update-naar-WordPress-7.0)
