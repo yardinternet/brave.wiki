@@ -8,7 +8,7 @@ Welkom! Deze wiki bevat documentatie en upgrade guides voor Brave.
 
 ## Nieuwste WordPress upgrades
 
-- [Update naar WordPress 7.1](Update-naar-WordPress-7.1-WIP)
+- [Update naar WordPress 7.1](Update-naar-WordPress-7.1-(WIP))
 - [Update naar WordPress 7.0](Update-naar-WordPress-7.0)
 - [Update naar WordPress 6.9](Update-naar-WordPress-6.9)
 - [Update naar WordPress 6.8](Update-naar-WordPress-6.8)
